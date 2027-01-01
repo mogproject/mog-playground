@@ -3697,7 +3697,7 @@ function $c_Lcom_mogproject_mogami_frontend_FrontendSettings$() {
   this.ag5 = 0;
   this.ag6 = 0;
   this.WY = false;
-  this.ag5 = 2026;
+  this.ag5 = 2027;
   this.ag6 = 4;
   this.WY = true;
 }
@@ -19925,7 +19925,7 @@ function $p_Lcom_mogproject_mogami_frontend_view_event_PointerUpSensor__initiali
   }))), true, true);
 }
 function $f_Lcom_mogproject_mogami_frontend_view_footer_FooterLike__element__Lorg_scalajs_dom_raw_HTMLDivElement($thiz) {
-  return $m_Lscalatags_JsDom$all$().D().j($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [$m_Lscalatags_JsDom$all$().al3().j($m_sci_Nil$()), $m_Lscalatags_JsDom$all$().aoc().j($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [$m_Lscalatags_JsDom$all$().kM().j($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [$m_Lscalatags_JsDom$all$().A().h("footer-text", $m_Lscalatags_JsDom$all$().n), ($m_Lscalatags_JsDom$all$(), new $c_Lscalatags_JsDom$StringFrag("Shogi Playground \u00a9 2017-2026 ")), $m_Lscalatags_JsDom$all$().gP().j($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [$m_Lscalatags_JsDom$all$().i9().h("https://mogproject.com", $m_Lscalatags_JsDom$all$().n), ($m_Lscalatags_JsDom$all$(), new $c_Lscalatags_JsDom$StringFrag("mogproject"))])), ($m_Lscalatags_JsDom$all$(), new $c_Lscalatags_JsDom$StringFrag(" - ")), $m_Lscalatags_JsDom$all$().gP().j($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [$m_Lscalatags_JsDom$all$().i9().h("./privacy/", $m_Lscalatags_JsDom$all$().n), ($m_Lscalatags_JsDom$all$(), new $c_Lscalatags_JsDom$StringFrag("Privacy Policy"))]))]))]))])).X();
+  return $m_Lscalatags_JsDom$all$().D().j($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [$m_Lscalatags_JsDom$all$().al3().j($m_sci_Nil$()), $m_Lscalatags_JsDom$all$().aoc().j($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [$m_Lscalatags_JsDom$all$().kM().j($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [$m_Lscalatags_JsDom$all$().A().h("footer-text", $m_Lscalatags_JsDom$all$().n), ($m_Lscalatags_JsDom$all$(), new $c_Lscalatags_JsDom$StringFrag("Shogi Playground \u00a9 2017-2027 ")), $m_Lscalatags_JsDom$all$().gP().j($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [$m_Lscalatags_JsDom$all$().i9().h("https://mogproject.com", $m_Lscalatags_JsDom$all$().n), ($m_Lscalatags_JsDom$all$(), new $c_Lscalatags_JsDom$StringFrag("mogproject"))])), ($m_Lscalatags_JsDom$all$(), new $c_Lscalatags_JsDom$StringFrag(" - ")), $m_Lscalatags_JsDom$all$().gP().j($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [$m_Lscalatags_JsDom$all$().i9().h("./privacy/", $m_Lscalatags_JsDom$all$().n), ($m_Lscalatags_JsDom$all$(), new $c_Lscalatags_JsDom$StringFrag("Privacy Policy"))]))]))]))])).X();
 }
 function $f_Lcom_mogproject_mogami_frontend_view_i18n_Messages__BRANCH_NO__I__T($thiz, branchNo) {
   return ((branchNo === 0) ? $thiz.Tj() : (($thiz.ET() + "#") + branchNo));
