@@ -3697,7 +3697,7 @@ function $c_Lcom_mogproject_mogami_frontend_FrontendSettings$() {
   this.ag5 = 0;
   this.ag6 = 0;
   this.WY = false;
-  this.ag5 = 2026;
+  this.ag5 = 2027;
   this.ag6 = 4;
   this.WY = true;
 }
